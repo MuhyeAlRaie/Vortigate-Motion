@@ -1,0 +1,16 @@
+{
+  "id": "CLIENT-ID",
+  "plan": "play-center",
+  "active": true,
+  "displayName": { "en": "Client name", "ar": "اسم العميل" },
+  "subscription": { "start": "2026-12-01", "end": "2027-11-30" },
+  "auth": { "username": "client-username", "passwordSha256": "RUN: npm run hash-password -- CLIENT-ID 'the-password'" },
+  "games": { "enabled": [], "disabled": [] },
+  "categories": [],
+  "maxStations": 5,
+  "features": {},
+  "branding": { "name": { "en": "Client name", "ar": "اسم العميل" }, "logo": null, "colors": { "primary": "#17A49C" } },
+  "home": { "featuredGame": null, "heroTitle": null, "heroText": null, "announcement": null },
+  "contactUrl": "https://motion.vortigate.com/#/page/contact",
+  "_notes": "TEMPLATE (folders starting with _ can never be opened). Easiest: npm run admin (dashboard) or npm run new-client. plan: home | school | play-center | enterprise. games.enabled empty = every game of the plan; list ids to restrict. games.disabled = hide these. categories empty = all."
+}

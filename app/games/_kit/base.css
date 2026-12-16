@@ -1,0 +1,3 @@
+/* Shared minimal page style for canvas games */
+html, body { margin: 0; height: 100%; overflow: hidden; background: #05070c; color: #fff; font-family: system-ui, "Segoe UI", Tahoma, sans-serif; user-select: none; }
+canvas { display: block; }

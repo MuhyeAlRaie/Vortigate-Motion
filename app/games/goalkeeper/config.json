@@ -1,0 +1,57 @@
+{
+  "id": "goalkeeper",
+  "title": {
+    "en": "Goal Keeper",
+    "ar": "حارس المرمى"
+  },
+  "shortDescription": {
+    "en": "Stop the penalty shots with your hands. 20 shots — how many can you save?",
+    "ar": "صدّ ركلات الجزاء بيديك. 20 تسديدة، كم واحدة ستصد؟"
+  },
+  "description": {
+    "en": "You are the goalkeeper in a packed stadium. Watch the striker, read the shot and throw your hands where the ball is going. Shots get faster and trickier as the match goes on.",
+    "ar": "أنت حارس المرمى في ملعب ممتلئ. راقب المهاجم، توقّع التسديدة، وحرّك يديك نحو مكان الكرة. تصبح التسديدات أسرع وأصعب مع تقدم المباراة."
+  },
+  "howToPlay": {
+    "en": [
+      "Stand about 2 m from the camera, arms visible.",
+      "Move your hands to where the ball will arrive.",
+      "A save = +100, faster saves on later shots score more.",
+      "Crossed arms = pause."
+    ],
+    "ar": [
+      "قف على بعد مترين، والذراعان ظاهرتان.",
+      "حرّك يديك إلى مكان وصول الكرة.",
+      "كل صدّة = 100+، والتسديدات المتأخرة تعطي نقاطاً أكثر.",
+      "تقاطع الذراعين = إيقاف مؤقت."
+    ]
+  },
+  "thumbnail": "assets/thumb.svg",
+  "banner": "assets/banner.svg",
+  "accent": "#22C55E",
+  "category": "sports",
+  "tags": [
+    "full-body",
+    "party"
+  ],
+  "tracking": "upper-body",
+  "players": {
+    "min": 1,
+    "max": 1
+  },
+  "requirements": {
+    "camera": true,
+    "distanceMeters": 2,
+    "space": {
+      "en": "2.5 × 2 m",
+      "ar": "2.5 × 2 م"
+    }
+  },
+  "durationMinutes": 2,
+  "access": "premium",
+  "visibility": "public",
+  "version": "1.0.0",
+  "entry": "scene.html",
+  "enabled": true,
+  "status": "available"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "boxing-fit",
+  "title": {
+    "en": "Boxing Fit",
+    "ar": "ملاكمة اللياقة"
+  },
+  "shortDescription": {
+    "en": "Punch the glowing pads as fast as you can. A real cardio workout.",
+    "ar": "اضرب الوسائد المضيئة بأسرع ما يمكن. تمرين كارديو حقيقي."
+  },
+  "description": {
+    "en": "Pads light up around your body — punch them with fast, straight jabs and hooks. Hit them before they fade for full points and keep a streak going. One-minute rounds that really get your heart rate up.",
+    "ar": "تضيء وسائد حول جسمك، فاضربها بلكمات سريعة ومستقيمة وجانبية. أصبها قبل أن تختفي لتحصل على كامل النقاط وحافظ على السلسلة. جولات من دقيقة ترفع نبضك فعلاً."
+  },
+  "howToPlay": {
+    "en": [
+      "Stand about 2 m from the camera, upper body visible.",
+      "Punch a lit pad with a FAST hand movement.",
+      "Hit before the ring closes for full points.",
+      "Crossed arms = pause."
+    ],
+    "ar": [
+      "قف على بعد مترين، والجزء العلوي ظاهر.",
+      "اضرب الوسادة المضيئة بحركة يد سريعة.",
+      "أصبها قبل أن تنغلق الدائرة لتحصل على كامل النقاط.",
+      "تقاطع الذراعين = إيقاف مؤقت."
+    ]
+  },
+  "thumbnail": "assets/thumb.svg",
+  "banner": "assets/banner.svg",
+  "accent": "#EF4444",
+  "category": "fitness",
+  "tags": [
+    "sports",
+    "full-body"
+  ],
+  "tracking": "upper-body",
+  "players": {
+    "min": 1,
+    "max": 2
+  },
+  "requirements": {
+    "camera": true,
+    "distanceMeters": 2,
+    "space": {
+      "en": "2 × 2 m",
+      "ar": "2 × 2 م"
+    }
+  },
+  "durationMinutes": 1,
+  "access": "premium",
+  "visibility": "public",
+  "version": "1.0.0",
+  "entry": "scene.html",
+  "enabled": true,
+  "status": "available"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "fruit-slice",
+  "title": {
+    "en": "Fruit Blade",
+    "ar": "نصل الفواكه"
+  },
+  "shortDescription": {
+    "en": "Swipe your finger like a blade to slice flying fruit — but never the bombs.",
+    "ar": "حرّك إصبعك كالنصل لتقطيع الفواكه الطائرة، لكن احذر القنابل."
+  },
+  "description": {
+    "en": "Fruit flies up from the bottom of the screen. Slash through it with fast finger movements, slice several in one swipe for combo bonuses and keep your blade away from the bombs. 60 seconds of juicy chaos.",
+    "ar": "تطير الفواكه من أسفل الشاشة. اقطعها بحركات سريعة من إصبعك، واقطع أكثر من فاكهة في حركة واحدة لنقاط إضافية، وأبعد نصلك عن القنابل. ستون ثانية من المتعة."
+  },
+  "howToPlay": {
+    "en": [
+      "Stand about 1 m from the camera.",
+      "Move your index finger FAST through the fruit to slice it.",
+      "Several fruits in one swipe = combo bonus.",
+      "Bombs cost 50 points."
+    ],
+    "ar": [
+      "قف على بعد متر من الكاميرا.",
+      "حرّك إصبع السبابة بسرعة عبر الفاكهة لتقطعها.",
+      "عدة فواكه في حركة واحدة = نقاط إضافية.",
+      "القنبلة تخصم 50 نقطة."
+    ]
+  },
+  "thumbnail": "assets/thumb.svg",
+  "banner": "assets/banner.svg",
+  "accent": "#F97316",
+  "category": "arcade",
+  "tags": [
+    "hand-tracking",
+    "party",
+    "family"
+  ],
+  "tracking": "hand",
+  "players": {
+    "min": 1,
+    "max": 2
+  },
+  "requirements": {
+    "camera": true,
+    "distanceMeters": 1,
+    "space": {
+      "en": "Arm's reach",
+      "ar": "مدى الذراعين"
+    }
+  },
+  "durationMinutes": 1,
+  "access": "free",
+  "visibility": "public",
+  "version": "1.0.0",
+  "entry": "scene.html",
+  "enabled": true,
+  "status": "available"
+}

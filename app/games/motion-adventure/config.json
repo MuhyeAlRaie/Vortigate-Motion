@@ -1,0 +1,25 @@
+{
+  "id": "motion-adventure",
+  "title": { "en": "Jungle Run", "ar": "سباق الغابة" },
+  "shortDescription": { "en": "Lean to switch lanes and jump for real to guide a cartoon fox through the jungle.", "ar": "مِل بجسمك لتغيير المسار واقفز فعلياً لتقود الثعلب الكرتوني عبر الغابة." },
+  "description": { "en": "A 3D endless runner controlled by your body. Lean left or right to change lanes, jump (or throw both hands up) to leap over logs, dodge the rocks and grab every coin. The jungle speeds up the longer you survive.", "ar": "لعبة جري ثلاثية الأبعاد تتحكم بها بجسمك. مِل يميناً أو يساراً لتغيير المسار، واقفز (أو ارفع يديك معاً) لتعبر فوق الجذوع، وتجنّب الصخور واجمع كل العملات. تزداد السرعة كلما صمدت أكثر." },
+  "howToPlay": {
+    "en": ["Stand about 2 m from the camera so your head, shoulders and hips are visible.", "Stand still for the first second — the game learns your centre.", "Step or lean left/right to change lanes.", "Jump, or raise both hands above your head, to jump over logs.", "Crossed arms = pause."],
+    "ar": ["قف على بعد مترين تقريباً حتى يظهر رأسك وكتفاك ووركاك.", "اثبت في الثانية الأولى حتى تتعلم اللعبة موقعك.", "خطوة أو ميل لليمين أو اليسار لتغيير المسار.", "اقفز، أو ارفع يديك فوق رأسك، لتقفز فوق الجذوع.", "تقاطع الذراعين = إيقاف مؤقت."]
+  },
+  "thumbnail": "assets/thumb.svg",
+  "banner": "assets/banner.svg",
+  "accent": "#22C55E",
+  "category": "adventure",
+  "tags": ["sports", "family", "full-body"],
+  "tracking": "upper-body",
+  "players": { "min": 1, "max": 1 },
+  "requirements": { "camera": true, "distanceMeters": 2, "webgl": true, "space": { "en": "2 × 2 m", "ar": "2 × 2 م" } },
+  "durationMinutes": 2,
+  "access": "premium",
+  "visibility": "public",
+  "version": "1.0.0",
+  "entry": "scene.html",
+  "enabled": true,
+  "status": "available"
+}

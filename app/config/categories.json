@@ -1,0 +1,104 @@
+{
+  "_notes": "Categories shown in the store. icon = name of an icon in core/ui.js. A game joins a category with config.json → category / tags.",
+  "categories": [
+    {
+      "id": "sports",
+      "icon": "ball",
+      "label": {
+        "en": "Sports",
+        "ar": "رياضة"
+      },
+      "color": "#22C55E"
+    },
+    {
+      "id": "fitness",
+      "icon": "heart",
+      "label": {
+        "en": "Fitness",
+        "ar": "لياقة"
+      },
+      "color": "#EF4444"
+    },
+    {
+      "id": "party",
+      "icon": "party",
+      "label": {
+        "en": "Party Games",
+        "ar": "ألعاب جماعية"
+      },
+      "color": "#EC4899"
+    },
+    {
+      "id": "adventure",
+      "icon": "compass",
+      "label": {
+        "en": "Adventure",
+        "ar": "مغامرات"
+      },
+      "color": "#F59E0B"
+    },
+    {
+      "id": "educational",
+      "icon": "book",
+      "label": {
+        "en": "Educational",
+        "ar": "تعليمية"
+      },
+      "color": "#3B82F6"
+    },
+    {
+      "id": "music",
+      "icon": "zap",
+      "label": {
+        "en": "Music & Dance",
+        "ar": "موسيقى ورقص"
+      },
+      "color": "#A855F7"
+    },
+    {
+      "id": "arcade",
+      "icon": "target",
+      "label": {
+        "en": "Arcade",
+        "ar": "أركيد"
+      },
+      "color": "#F97316"
+    },
+    {
+      "id": "family",
+      "icon": "users",
+      "label": {
+        "en": "Family & Kids",
+        "ar": "العائلة والأطفال"
+      },
+      "color": "#14B8A6"
+    },
+    {
+      "id": "multiplayer",
+      "icon": "users",
+      "label": {
+        "en": "Multiplayer",
+        "ar": "متعددة اللاعبين"
+      },
+      "color": "#8B5CF6"
+    },
+    {
+      "id": "hand-tracking",
+      "icon": "hand",
+      "label": {
+        "en": "Hand Tracking",
+        "ar": "تتبع اليد"
+      },
+      "color": "#17A49C"
+    },
+    {
+      "id": "full-body",
+      "icon": "body",
+      "label": {
+        "en": "Full Body Motion",
+        "ar": "حركة الجسم كامل"
+      },
+      "color": "#06B6D4"
+    }
+  ]
+}

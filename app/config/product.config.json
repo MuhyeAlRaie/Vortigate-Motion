@@ -1,0 +1,17 @@
+{
+  "productName": "Vortigate Motion",
+  "company": "Vortigate",
+  "appVersion": "1.0.0",
+  "appUrl": "https://motion.vortigate.com/",
+  "defaultLanguage": "ar",
+  "languages": ["ar", "en"],
+  "defaultClient": "public",
+  "contactUrl": "https://motion.vortigate.com/#/page/contact",
+  "contactEmail": "info@vortigate.com",
+  "licenseRecheckMinutes": 5,
+  "tagline": {
+    "en": "Your body is the controller.",
+    "ar": "جسمك هو يد التحكم."
+  },
+  "_notes": "Global product settings. defaultClient = the client opened when the link has no ?client= and nothing is remembered on the device."
+}

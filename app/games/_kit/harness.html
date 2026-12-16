@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Vortigate Motion — game test harness</title>
+  <style>
+    html, body { margin: 0; height: 100%; background: #000; color: #fff; font: 13px system-ui, sans-serif; }
+    iframe { position: fixed; inset: 0; width: 100%; height: 100%; border: 0; }
+    #bar { position: fixed; left: 8px; bottom: 8px; z-index: 2; background: #000a; padding: 6px 10px; border-radius: 8px; }
+  </style>
+</head>
+<body>
+  <iframe id="game" title="game"></iframe>
+  <div id="bar"></div>
+  <script type="module">
+    /**
+     * Developer harness: runs a game exactly like the platform does (same protocol, same SDK) but feeds
+     * SYNTHETIC tracking data, so games can be tested without a camera.
+     *   games/_kit/harness.html?game=bowling&players=2&lang=ar
+     * The synthetic players stand still, sway, and swing an arm every few seconds; hands draw circles and pinch.
+     */
+    import { msg, isMsg, TO_GAME, TO_PLATFORM } from '../../sdk/protocol.js';
+    const q = new URLSearchParams(location.search);
+    const id = q.get('game') || 'hand-challenge';
+    const players = Number(q.get('players') || 1);
+    const cfg = await (await fetch(`../${id}/config.json`)).json();
+    const frame = document.getElementById('game');
+    const bar = document.getElementById('bar');
+    const log = [];
+    const show = () => { bar.textContent = `${id} · ${players}P · ${log.slice(-3).join(' · ')}`; };
+    frame.src = `../${id}/${cfg.entry}`;
+    const send = (type, data) => frame.contentWindow.postMessage(msg(type, data), location.origin);
+    const caps = cfg.tracking === 'hand' ? ['hands'] : ['pose'];
+
+    function pose(cx, t, swingPhase) {
+      const lm = Array.from({ length: 33 }, () => ({ x: cx, y: 0.5, z: 0, visibility: 0.95 }));
+      const set = (i, x, y) => { lm[i] = { x: cx + x, y, z: 0, visibility: 0.95 }; };
+      const sway = Math.sin(t * 0.8) * 0.03;
+      set(0, sway, 0.18); set(2, sway - 0.02, 0.16); set(5, sway + 0.02, 0.16); set(7, sway - 0.04, 0.18); set(8, sway + 0.04, 0.18);
+      set(11, sway - 0.08, 0.3); set(12, sway + 0.08, 0.3); set(23, -0.06, 0.55); set(24, 0.06, 0.55);
+      set(25, -0.06, 0.72); set(26, 0.06, 0.72); set(27, -0.06, 0.9); set(28, 0.06, 0.9);
+      // left arm relaxed, right arm: swing (down by the hip → up past the shoulder) or waving
+      set(13, sway - 0.12, 0.42); set(15, sway - 0.13, 0.52);
+      const s = swingPhase; // 0..1
+      const wy = s < 0.5 ? 0.62 : 0.62 - (s - 0.5) * 2 * 0.5;
+      set(14, sway + 0.12, (0.3 + wy) / 2); set(16, sway + 0.12, wy);
+      return lm;
+    }
+    function hand(cx, cy, t, player, label) {
+      const x = cx + Math.cos(t * 1.3) * 0.18; const y = cy + Math.sin(t * 1.7) * 0.22;
+      const pinch = Math.sin(t * 2.2) > 0.6;
+      const lm = Array.from({ length: 21 }, () => ({ x, y: y + 0.1, z: 0 }));
+      lm[0] = { x, y: y + 0.16, z: 0 }; lm[5] = { x: x - 0.02, y: y + 0.06, z: 0 }; lm[9] = { x, y: y + 0.06, z: 0 }; lm[17] = { x: x + 0.04, y: y + 0.07, z: 0 };
+      lm[8] = { x, y, z: 0 }; lm[4] = pinch ? { x: x + 0.004, y: y + 0.004, z: 0 } : { x: x + 0.06, y: y + 0.05, z: 0 };
+      return { handedness: label, score: 1, player, landmarks: lm };
+    }
+
+    addEventListener('message', (e) => {
+      if (e.source !== frame.contentWindow || !isMsg(e.data)) return;
+      const { type, data } = e.data;
+      if (type === TO_PLATFORM.READY) {
+        send(TO_GAME.INIT, { game: { id, title: cfg.title, version: cfg.version, tracking: cfg.tracking }, lang: q.get('lang') || 'en', sound: false, session: { timeLimitSec: null }, players: { count: players, max: cfg.players?.max || 1 }, capabilities: caps });
+        send(TO_GAME.TRACKING, { hands: caps.includes('hands') ? 'detected' : 'idle', pose: caps.includes('pose') ? 'detected' : 'idle' });
+        setTimeout(() => { send(TO_GAME.START, {}); start(); }, 300);
+      }
+      log.push(`${type}${data?.value != null ? `=${data.value}` : ''}${data?.players ? `[${data.players}]` : ''}${data?.score != null ? ` score=${data.score}` : ''}`);
+      window.__events = log; show();
+    });
+
+    function start() {
+      const t0 = performance.now();
+      const tick = () => {
+        const t = (performance.now() - t0) / 1000;
+        const f = { t: Math.round(performance.now()) };
+        const swing = ((t % 4) / 4);
+        if (caps.includes('pose')) {
+          const ps = players === 2 ? [pose(0.3, t, swing), pose(0.7, t + 1, (swing + 0.5) % 1)] : [pose(0.5, t, swing)];
+          f.pose = { landmarks: ps[0], players: ps };
+        }
+        if (caps.includes('hands')) f.hands = players === 2 ? [hand(0.27, 0.45, t, 0, 'Right'), hand(0.73, 0.45, t + 2, 1, 'Right')] : [hand(0.5, 0.45, t, 0, 'Right')];
+        send(TO_GAME.FRAME, f);
+        requestAnimationFrame(tick);
+      };
+      tick();
+    }
+  </script>
+</body>
+</html>

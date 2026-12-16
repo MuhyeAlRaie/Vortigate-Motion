@@ -1,0 +1,97 @@
+{
+  "_notes": "Subscription plans. Every value can be overridden per client in clients/<id>/client.json (features, maxStations, sessionMinutes). gameAccess: 'free' = only games with access:'free' · 'list' = only the games listed by the client (games.enabled, or demo.games for the demo) · 'all' = every enabled game (restricted to games.enabled when the client lists some). showLockedGames: show games the visitor cannot play, with a lock. login: the client must sign in with username + password (Doodle World style). privateGames: may own private games (games/<id>/config.json → visibility:'private', owners:[client-id]). branding: 'none' | 'logo' | 'full'.",
+  "plans": {
+    "public": {
+      "label": { "en": "Public", "ar": "عام" },
+      "listed": false,
+      "login": false,
+      "gameAccess": "free",
+      "showLockedGames": true,
+      "sessionMinutes": null,
+      "branding": "none",
+      "privateGames": false,
+      "maxStations": null,
+      "features": { "gestureNavigation": true, "fullBodyTracking": true, "fullscreen": true, "saveResults": true, "replay": true }
+    },
+    "demo": {
+      "label": { "en": "Demo", "ar": "تجريبي" },
+      "listed": true,
+      "login": false,
+      "gameAccess": "list",
+      "showLockedGames": true,
+      "sessionMinutes": 3,
+      "branding": "none",
+      "privateGames": false,
+      "maxStations": null,
+      "features": { "gestureNavigation": true, "fullBodyTracking": true, "fullscreen": true, "saveResults": false, "replay": true },
+      "benefits": {
+        "en": ["Try selected games for free", "No account needed", "Full gesture navigation"],
+        "ar": ["جرّب ألعاباً مختارة مجاناً", "بدون حساب", "تنقل كامل بالإيماءات"]
+      }
+    },
+    "home": {
+      "label": { "en": "Home", "ar": "منزلي" },
+      "listed": true,
+      "login": true,
+      "gameAccess": "all",
+      "showLockedGames": false,
+      "sessionMinutes": null,
+      "branding": "none",
+      "privateGames": false,
+      "maxStations": 1,
+      "features": { "gestureNavigation": true, "fullBodyTracking": true, "fullscreen": true, "saveResults": true, "replay": true },
+      "benefits": {
+        "en": ["All free and premium games", "1 device", "Scores saved on your device"],
+        "ar": ["كل الألعاب المجانية والمميزة", "جهاز واحد", "حفظ النتائج على جهازك"]
+      }
+    },
+    "school": {
+      "label": { "en": "School", "ar": "مدارس" },
+      "listed": true,
+      "login": true,
+      "gameAccess": "all",
+      "showLockedGames": false,
+      "sessionMinutes": null,
+      "branding": "logo",
+      "privateGames": false,
+      "maxStations": 10,
+      "features": { "gestureNavigation": true, "fullBodyTracking": true, "fullscreen": true, "saveResults": true, "replay": true },
+      "benefits": {
+        "en": ["Educational and fitness games", "School logo on screen", "Up to 10 classroom stations"],
+        "ar": ["ألعاب تعليمية ورياضية", "شعار المدرسة على الشاشة", "حتى 10 محطات صفية"]
+      }
+    },
+    "play-center": {
+      "label": { "en": "Play Center", "ar": "مراكز الألعاب" },
+      "listed": true,
+      "login": true,
+      "gameAccess": "all",
+      "showLockedGames": false,
+      "sessionMinutes": null,
+      "branding": "full",
+      "privateGames": false,
+      "maxStations": 5,
+      "features": { "gestureNavigation": true, "fullBodyTracking": true, "fullscreen": true, "saveResults": true, "replay": true },
+      "benefits": {
+        "en": ["All games", "Your logo and colours", "Up to 5 play stations"],
+        "ar": ["كل الألعاب", "شعارك وألوانك", "حتى 5 محطات لعب"]
+      }
+    },
+    "enterprise": {
+      "label": { "en": "Enterprise", "ar": "مؤسسات" },
+      "listed": true,
+      "login": true,
+      "gameAccess": "all",
+      "showLockedGames": false,
+      "sessionMinutes": null,
+      "branding": "full",
+      "privateGames": true,
+      "maxStations": 50,
+      "features": { "gestureNavigation": true, "fullBodyTracking": true, "fullscreen": true, "saveResults": true, "replay": true },
+      "benefits": {
+        "en": ["All games + private games made for you", "Full branding and custom homepage", "Large number of stations"],
+        "ar": ["كل الألعاب + ألعاب خاصة بك", "هوية كاملة وصفحة رئيسية مخصصة", "عدد كبير من المحطات"]
+      }
+    }
+  }
+}

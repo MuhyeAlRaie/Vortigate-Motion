@@ -1,0 +1,52 @@
+{
+  "id": "uno",
+  "plan": "play-center",
+  "active": true,
+  "displayName": {
+    "en": "UNO Play Center",
+    "ar": "مركز أونو للألعاب"
+  },
+  "subscription": {
+    "start": "2026-12-01",
+    "end": "2027-11-30"
+  },
+  "auth": {
+    "username": "uno",
+    "passwordSha256": "6f78d15f699b667d10b6ff22a51dfcc7f052e3510fd8a4ba02c7c779cc0a391f"
+  },
+  "games": {
+    "enabled": [],
+    "disabled": []
+  },
+  "categories": [],
+  "maxStations": 5,
+  "features": {},
+  "branding": {
+    "name": {
+      "en": "UNO Play Center",
+      "ar": "مركز أونو للألعاب"
+    },
+    "logo": "assets/clients/uno/logo.svg",
+    "colors": {
+      "primary": "#E4572E",
+      "primaryHover": "#F26B43"
+    }
+  },
+  "home": {
+    "featuredGame": "bowling",
+    "heroTitle": {
+      "en": "Welcome to UNO",
+      "ar": "أهلاً بكم في أونو"
+    },
+    "heroText": {
+      "en": "Bowling night! Grab a friend and play 2-player Strike Bowling.",
+      "ar": "ليلة البولينغ! خذ صديقك والعب بولينغ سترايك للاعبَين."
+    },
+    "announcement": {
+      "en": "New: Strike Bowling for 2 players.",
+      "ar": "جديد: بولينغ سترايك للاعبَين."
+    }
+  },
+  "contactUrl": "https://motion.vortigate.com/#/page/contact",
+  "_notes": "Created 2026-12-16. Renew = change subscription.end · Suspend = \"active\": false · New password = npm run hash-password -- uno '<pw>' · Or use npm run admin."
+}

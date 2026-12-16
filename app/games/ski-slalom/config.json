@@ -1,0 +1,57 @@
+{
+  "id": "ski-slalom",
+  "title": {
+    "en": "Snow Slalom",
+    "ar": "تزلّج الثلج"
+  },
+  "shortDescription": {
+    "en": "Lean your body to steer down the mountain through the slalom gates.",
+    "ar": "مِل بجسمك لتوجيه المتزلج بين بوابات التزلج نزولاً من الجبل."
+  },
+  "description": {
+    "en": "Feel the speed of a downhill run. Lean left and right to carve between the flags, avoid the pine trees and catch the snowflakes. Simple to learn, great for the whole family.",
+    "ar": "اشعر بسرعة النزول من الجبل. مِل يساراً ويميناً لتمر بين الأعلام، وتجنّب أشجار الصنوبر والتقط ندف الثلج. سهلة التعلم ومناسبة للعائلة كلها."
+  },
+  "howToPlay": {
+    "en": [
+      "Stand about 2 m from the camera, upper body visible.",
+      "Lean (tilt your shoulders) left or right to steer.",
+      "Pass between the two flags of each gate: +50.",
+      "Trees slow you down."
+    ],
+    "ar": [
+      "قف على بعد مترين، والجزء العلوي ظاهر.",
+      "مِل بكتفيك يساراً أو يميناً للتوجيه.",
+      "مرّ بين علمَي كل بوابة: 50+.",
+      "الأشجار تبطئك."
+    ]
+  },
+  "thumbnail": "assets/thumb.svg",
+  "banner": "assets/banner.svg",
+  "accent": "#38BDF8",
+  "category": "sports",
+  "tags": [
+    "full-body",
+    "family"
+  ],
+  "tracking": "upper-body",
+  "players": {
+    "min": 1,
+    "max": 1
+  },
+  "requirements": {
+    "camera": true,
+    "distanceMeters": 2,
+    "space": {
+      "en": "2 × 2 m",
+      "ar": "2 × 2 م"
+    }
+  },
+  "durationMinutes": 2,
+  "access": "free",
+  "visibility": "public",
+  "version": "1.0.0",
+  "entry": "scene.html",
+  "enabled": true,
+  "status": "available"
+}

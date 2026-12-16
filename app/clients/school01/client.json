@@ -1,0 +1,40 @@
+{
+  "id": "school01",
+  "plan": "school",
+  "active": true,
+  "displayName": {
+    "en": "Al-Noor School",
+    "ar": "مدرسة النور"
+  },
+  "subscription": {
+    "start": "2026-09-01",
+    "end": "2027-06-30"
+  },
+  "auth": {
+    "username": "school01",
+    "passwordSha256": "13068d9066086b9156fedd75a5e8a50bfc9fd1709e9fff8e7db9fe82c0739fab"
+  },
+  "games": {
+    "enabled": [
+      "hand-challenge",
+      "bubble-pop",
+      "body-challenge",
+      "ski-slalom",
+      "goalkeeper"
+    ],
+    "disabled": []
+  },
+  "categories": [],
+  "maxStations": 10,
+  "features": {},
+  "branding": {
+    "name": {
+      "en": "Al-Noor School",
+      "ar": "مدرسة النور"
+    },
+    "logo": "assets/clients/school01/logo.svg"
+  },
+  "home": {},
+  "contactUrl": "https://motion.vortigate.com/#/page/contact",
+  "_notes": "Created 2026-12-16. Renew = change subscription.end · Suspend = \"active\": false · New password = npm run hash-password -- school01 '<pw>' · Or use npm run admin."
+}

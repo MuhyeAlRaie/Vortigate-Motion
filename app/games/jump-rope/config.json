@@ -1,0 +1,35 @@
+{
+  "id": "jump-rope",
+  "title": {
+    "en": "Jump Rope Challenge",
+    "ar": "تحدي نط الحبل"
+  },
+  "shortDescription": {
+    "en": "Real jumps, real cardio — beat your record.",
+    "ar": "قفز حقيقي وكارديو حقيقي، اكسر رقمك القياسي."
+  },
+  "description": {
+    "en": "Real jumps, real cardio — beat your record.",
+    "ar": "قفز حقيقي وكارديو حقيقي، اكسر رقمك القياسي."
+  },
+  "thumbnail": "assets/thumb.svg",
+  "banner": "assets/banner.svg",
+  "accent": "#EF4444",
+  "category": "fitness",
+  "tags": [
+    "full-body"
+  ],
+  "tracking": "full-body",
+  "players": {
+    "min": 1,
+    "max": 1
+  },
+  "requirements": {
+    "camera": true
+  },
+  "access": "premium",
+  "visibility": "public",
+  "version": "0.1.0",
+  "enabled": true,
+  "status": "coming-soon"
+}

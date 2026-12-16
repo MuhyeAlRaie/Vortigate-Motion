@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" width="1600" height="700"><defs>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="soft"><feGaussianBlur stdDeviation="18"/></filter>
+<radialGradient id="vig" cx="50%" cy="45%" r="75%"><stop offset="55%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity=".55"/></radialGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7f1d1d"/><stop offset="1" stop-color="#0b0d12"/></linearGradient></defs><rect width="1600" height="700" fill="url(#bg)"/><circle cx="293" cy="637" r="93" fill="#F87171" opacity=".08"/><circle cx="1215" cy="608" r="73" fill="#F87171" opacity=".08"/><circle cx="1478" cy="145" r="37" fill="#F87171" opacity=".08"/><circle cx="804" cy="629" r="130" fill="#F87171" opacity=".08"/><circle cx="1528" cy="358" r="133" fill="#F87171" opacity=".08"/><circle cx="896" cy="101" r="101" fill="#F87171" opacity=".08"/><circle cx="1285" cy="297" r="98" fill="#F87171" opacity=".08"/><circle cx="415" cy="193" r="79" fill="#F87171" opacity=".08"/><g stroke="#fff" stroke-width="23.9" stroke-linecap="round" fill="none" filter="url(#glow)">
+<line x1="880.0000000000001" y1="177.8" x2="880.0000000000001" y2="390.6"/>
+<line x1="805.5200000000001" y1="177.8" x2="954.4800000000001" y2="177.8"/>
+<polyline points="805.5200000000001,177.8 749.6600000000001,284.2 693.8000000000002,390.6"/>
+<polyline points="954.4800000000001,177.8 1010.3400000000001,284.2 1066.2,390.6"/>
+<line x1="880.0000000000001" y1="390.6" x2="826.8000000000001" y2="630.0"/><line x1="880.0000000000001" y1="390.6" x2="933.2000000000002" y2="630.0"/>
+<circle cx="880.0000000000001" cy="92.68" r="45.220000000000006" fill="#fff"/></g><ellipse cx="880.0000000000001" cy="315.0" rx="252.0" ry="336.0" fill="none" stroke="#F87171" stroke-width="7" filter="url(#glow)"/><rect width="1600" height="700" fill="url(#vig)"/></svg>

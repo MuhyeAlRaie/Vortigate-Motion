@@ -1,0 +1,58 @@
+/* Vortigate Motion — launcher, in-game HUD, overlays */
+.play-stage { position: fixed; inset: 0; z-index: 40; background: #000; }
+.game-frame { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; background: #000; }
+.play-screen { position: absolute; inset: 0; display: grid; place-items: center; padding: 24px; background: radial-gradient(900px 500px at 50% 0%, rgba(23, 164, 156, .2), transparent 70%), var(--bg); overflow: auto; }
+.play-screen.with-art { background-size: cover; background-position: center; }
+.play-screen.with-art::before { content: ""; position: absolute; inset: 0; background: rgba(11, 13, 18, .82); backdrop-filter: blur(6px); }
+.play-screen.clear { background: rgba(0, 0, 0, .35); }
+.play-card { position: relative; width: min(640px, 100%); padding: 36px; border-radius: 24px; background: rgba(21, 25, 35, .94); border: 1px solid rgba(255, 255, 255, .08); box-shadow: var(--shadow); text-align: center; display: grid; justify-items: center; gap: 6px; }
+.play-card .check-list { text-align: start; width: 100%; }
+.play-card .btn-row { justify-content: center; }
+.play-card h1 { font-size: clamp(1.8rem, 3vw, 2.6rem); }
+.play-card .kicker { color: var(--accent); font-weight: 800; letter-spacing: .08em; text-transform: uppercase; margin: 0; }
+.play-card .cam-preview.check { max-width: 480px; margin: 8px 0; transform: none; }
+.play-card .lead.ok { color: #4ADE80; }
+.play-icon { width: 84px; height: 84px; border-radius: 24px; display: grid; place-items: center; background: rgba(23, 164, 156, .16); color: var(--accent); margin-bottom: 8px; }
+.play-icon.win { background: rgba(230, 180, 80, .18); color: var(--premium); }
+.play-overlay { position: absolute; inset: 0; z-index: 5; }
+.play-overlay > .play-screen { background: rgba(11, 13, 18, .78); backdrop-filter: blur(8px); }
+.play-overlay > .play-screen.clear { background: rgba(0, 0, 0, .25); backdrop-filter: none; }
+.menu-buttons { display: grid; gap: 14px; width: min(420px, 100%); margin: 14px 0; }
+.menu-buttons .btn { width: 100%; }
+.big-score { font-size: clamp(3.5rem, 9vw, 6rem); font-weight: 900; line-height: 1; background: linear-gradient(180deg, #fff, var(--accent)); -webkit-background-clip: text; background-clip: text; color: transparent; margin: 6px 0; }
+.countdown { font-size: clamp(6rem, 22vw, 14rem); font-weight: 900; color: #fff; text-shadow: 0 0 60px var(--accent), 0 10px 40px rgba(0, 0, 0, .6); line-height: 1; }
+.countdown.pop { animation: pop .5s ease; }
+@keyframes pop { from { transform: scale(1.6); opacity: .2; } to { transform: none; opacity: 1; } }
+
+/* HUD */
+.play-hud { position: absolute; top: 0; left: 0; right: 0; z-index: 4; display: flex; align-items: center; gap: 12px; padding: 14px 18px; pointer-events: none; background: linear-gradient(180deg, rgba(0, 0, 0, .55), transparent); }
+.play-hud > * { pointer-events: auto; }
+.hud-btn { width: 48px; height: 48px; border-radius: 14px; border: 1px solid rgba(255, 255, 255, .18); background: rgba(11, 13, 18, .6); color: #fff; display: grid; place-items: center; cursor: pointer; }
+.hud-btn:hover { background: var(--accent); color: var(--accent-ink); }
+.hud-title { font-weight: 800; font-size: 1.05rem; text-shadow: 0 2px 8px #000; }
+.hud-spacer { flex: 1; }
+.hud-track, .hud-time, .hud-fps, .hud-score-box { display: inline-flex; align-items: center; gap: 6px; height: 40px; padding: 0 14px; border-radius: 999px; background: rgba(11, 13, 18, .65); border: 1px solid rgba(255, 255, 255, .12); font-weight: 700; font-size: .9rem; }
+.hud-track.detected { color: #4ADE80; }
+.hud-track.lost { color: #FCD34D; }
+.hud-time.low { color: #FCA5A5; border-color: rgba(239, 68, 68, .5); animation: blink 1s infinite; }
+.hud-score-box { font-size: 1.2rem; color: var(--premium); padding: 0 18px; }
+.hud-score { color: #fff; min-width: 2ch; text-align: center; }
+.lost-notice { position: absolute; z-index: 6; left: 50%; bottom: 40px; transform: translateX(-50%); display: flex; align-items: center; gap: 12px; padding: 16px 24px; border-radius: 16px; background: rgba(245, 158, 11, .92); color: #1F1300; font-weight: 800; font-size: 1.1rem; box-shadow: var(--shadow); animation: rise .3s ease; }
+/* players choice + duel result */
+.player-choice { width: 100%; margin-top: 8px; }
+.player-opts { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.player-opt { display: grid; justify-items: center; gap: 6px; padding: 18px; border-radius: 16px; border: 2px solid var(--line); background: var(--card); color: var(--text-2); font: 700 1.05rem var(--font); cursor: pointer; }
+.player-opt.active { border-color: var(--accent); color: var(--text); background: color-mix(in srgb, var(--accent) 16%, var(--card)); }
+.player-opt:hover, .player-opt.g-hover { color: var(--text); }
+.duel { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; width: 100%; }
+.duel-p { padding: 14px; border-radius: 16px; background: var(--card); }
+.duel-p.win { box-shadow: 0 0 0 2px var(--premium); }
+.duel .big-score { font-size: clamp(2.6rem, 6vw, 4rem); }
+.play-hud.minimal { top: auto; bottom: 0; background: none; padding: 12px; gap: 8px; }
+.play-hud.minimal .hud-btn { width: 42px; height: 42px; }
+.cam-corner { position: absolute; top: 10px; z-index: 3; border: 3px solid #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 6px 20px rgba(0, 0, 0, .5); background: #000; pointer-events: none; }
+.cam-corner.left { left: 10px; }
+.cam-corner.right { right: 10px; }
+.cam-corner canvas { display: block; width: 100%; height: auto; max-width: 13vw; }
+.cam-tag { position: absolute; top: -2px; left: 4px; font: italic 900 1.7rem var(--font); color: #ef4444; -webkit-text-stroke: 2px #fff; }
+.cam-tag.p2 { left: auto; right: 4px; color: #2563eb; }

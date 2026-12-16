@@ -1,0 +1,25 @@
+{
+  "id": "body-challenge",
+  "title": { "en": "Move Match", "ar": "طابِق الحركة" },
+  "shortDescription": { "en": "Copy the pose on screen before time runs out — T-pose, star jump, squat and more.", "ar": "قلّد الوضعية على الشاشة قبل انتهاء الوقت: وضعية T، قفزة النجمة، القرفصاء وغيرها." },
+  "description": { "en": "A full-body reaction game. A pose appears; match it with your whole body and hold it until the ring fills. The faster you match, the more points you earn. Twelve poses per round — great for warm-ups, classrooms and parties.", "ar": "لعبة ردّ فعل بالجسم كاملاً. تظهر وضعية، فطابقها بجسمك وثبّت حتى تمتلئ الدائرة. كلما طابقت أسرع زادت النقاط. اثنتا عشرة وضعية في كل جولة، ومناسبة للإحماء والصفوف والحفلات." },
+  "howToPlay": {
+    "en": ["Stand about 2.5 m from the camera so your whole body is visible.", "Stand straight for the first second.", "Copy the pose shown on the left and hold it until the ring is full.", "You have 5 seconds per pose. Crossed arms = pause."],
+    "ar": ["قف على بعد 2.5 م تقريباً حتى يظهر جسمك كاملاً.", "قف مستقيماً في الثانية الأولى.", "قلّد الوضعية الظاهرة على اليسار وثبّت حتى تمتلئ الدائرة.", "لديك 5 ثوانٍ لكل وضعية. تقاطع الذراعين = إيقاف مؤقت."]
+  },
+  "thumbnail": "assets/thumb.svg",
+  "banner": "assets/banner.svg",
+  "accent": "#A855F7",
+  "category": "fitness",
+  "tags": ["full-body", "party", "educational", "family"],
+  "tracking": "full-body",
+  "players": { "min": 1, "max": 2 },
+  "requirements": { "camera": true, "distanceMeters": 2.5, "webgl": false, "space": { "en": "2 × 2.5 m", "ar": "2 × 2.5 م" } },
+  "durationMinutes": 2,
+  "access": "premium",
+  "visibility": "public",
+  "version": "1.0.0",
+  "entry": "scene.html",
+  "enabled": true,
+  "status": "available"
+}

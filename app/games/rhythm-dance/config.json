@@ -1,0 +1,58 @@
+{
+  "id": "rhythm-dance",
+  "title": {
+    "en": "Beat Dance",
+    "ar": "رقصة الإيقاع"
+  },
+  "shortDescription": {
+    "en": "Hit the glowing notes with your hands right on the beat.",
+    "ar": "المس النغمات المضيئة بيديك على الإيقاع تماماً."
+  },
+  "description": {
+    "en": "A rhythm game for your arms. Notes appear around your body and a ring closes in time with the music — reach the note with your hand exactly when the ring meets it. Perfect timing doubles your points.",
+    "ar": "لعبة إيقاع لذراعيك. تظهر النغمات حول جسمك وتنغلق دائرة مع الموسيقى، فالمس النغمة بيدك لحظة التقاء الدائرة بها. التوقيت المثالي يضاعف نقاطك."
+  },
+  "howToPlay": {
+    "en": [
+      "Stand about 2 m from the camera.",
+      "Notes appear high or low, left or right.",
+      "Put a hand on the note when the ring closes.",
+      "Perfect = 100, Good = 50. Keep the streak!"
+    ],
+    "ar": [
+      "قف على بعد مترين من الكاميرا.",
+      "تظهر النغمات في الأعلى أو الأسفل، يميناً أو يساراً.",
+      "ضع يدك على النغمة عندما تنغلق الدائرة.",
+      "مثالي = 100، جيد = 50. حافظ على السلسلة!"
+    ]
+  },
+  "thumbnail": "assets/thumb.svg",
+  "banner": "assets/banner.svg",
+  "accent": "#A855F7",
+  "category": "music",
+  "tags": [
+    "full-body",
+    "party",
+    "fitness"
+  ],
+  "tracking": "upper-body",
+  "players": {
+    "min": 1,
+    "max": 1
+  },
+  "requirements": {
+    "camera": true,
+    "distanceMeters": 2,
+    "space": {
+      "en": "2 × 2 m",
+      "ar": "2 × 2 م"
+    }
+  },
+  "durationMinutes": 2,
+  "access": "premium",
+  "visibility": "public",
+  "version": "1.0.0",
+  "entry": "scene.html",
+  "enabled": true,
+  "status": "available"
+}

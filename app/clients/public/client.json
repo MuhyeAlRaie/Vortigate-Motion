@@ -1,0 +1,7 @@
+{
+  "id": "public",
+  "plan": "public",
+  "displayName": { "en": "Vortigate Motion", "ar": "Vortigate Motion" },
+  "contactUrl": "https://motion.vortigate.com/#/page/contact",
+  "_notes": "The main public platform (opened when the link has no ?client=). No login. Everyone can browse every public game; only games with access:\"free\" are playable. Premium games show a subscription message."
+}

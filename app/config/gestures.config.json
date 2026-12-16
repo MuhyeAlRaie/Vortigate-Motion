@@ -1,0 +1,16 @@
+{
+  "_notes": "Default gesture settings. Each user can change sensitivity, dwell and cooldown in Settings (saved on the device).",
+  "pointerSmoothing": 0.5,
+  "pinchEnter": 0.32,
+  "pinchExit": 0.48,
+  "clickCooldownMs": 450,
+  "dwellEnabled": true,
+  "dwellMs": 1300,
+  "swipeMinDistance": 0.22,
+  "swipeMaxMs": 450,
+  "swipeCooldownMs": 700,
+  "fistHoldMs": 700,
+  "palmHoldMs": 900,
+  "reach": { "minX": 0.18, "maxX": 0.82, "minY": 0.15, "maxY": 0.75 },
+  "mirror": true
+}

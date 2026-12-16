@@ -1,0 +1,22 @@
+{
+  "name": "vortigate-motion",
+  "version": "1.0.0",
+  "description": "Vortigate Motion — browser motion-gaming platform (hand + body tracking with MediaPipe). Static site for GitHub Pages; clients & subscriptions as files (Doodle World model), no Supabase.",
+  "private": true,
+  "type": "module",
+  "author": "Vortigate",
+  "license": "UNLICENSED",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "serve": "node tools/serve.mjs",
+    "admin": "node admin/server.mjs",
+    "new-client": "node tools/new-client.mjs",
+    "hash-password": "node tools/hash-password.mjs",
+    "check-clients": "node tools/check-clients.mjs",
+    "new-game": "node tools/new-game.mjs",
+    "check-games": "node tools/check-games.mjs",
+    "vendor:models": "node tools/vendor-models.mjs",
+    "art": "python3 tools/art/generate_art.py"
+  },
+  "engines": { "node": ">=18" }
+}

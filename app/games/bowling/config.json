@@ -1,0 +1,64 @@
+{
+  "id": "bowling",
+  "title": {
+    "en": "Strike Bowling",
+    "ar": "بولينغ سترايك"
+  },
+  "shortDescription": {
+    "en": "Step to aim, swing your arm and roll for a strike in a neon bowling alley. 1–2 players.",
+    "ar": "تحرّك لتحديد الاتجاه، وأرجح ذراعك وارمِ الكرة لتسقط كل القوارير في صالة بولينغ مضيئة. للاعب أو لاعبين."
+  },
+  "description": {
+    "en": "Real bowling with your real arm. Step left or right to line up your shot, then swing your arm forward like a real bowler — the faster the swing, the faster the ball, and a sideways flick adds curve. Five frames with real strike and spare scoring. Play alone, or side by side with a friend at the same time on a split screen — each with their own lane and character.",
+    "ar": "بولينغ حقيقي بذراعك الحقيقية. تحرّك يميناً أو يساراً لتحديد اتجاه الرمية، ثم أرجح ذراعك للأمام كلاعب بولينغ حقيقي. كلما كانت الأرجحة أسرع كانت الكرة أسرع، وحركة جانبية تعطيها انحناءً. خمسة أشواط بنظام النقاط الحقيقي (سترايك وسبير). العب وحدك، أو مع صديق في نفس الوقت على شاشة مقسومة، ولكل منكما مساره وشخصيته."
+  },
+  "howToPlay": {
+    "en": [
+      "Stand about 2 m from the camera, upper body visible (2 players: side by side, both play at the same time).",
+      "Step left/right to move the aim arrow.",
+      "Lower your arm by your hip, then swing it forward and up past your shoulder to bowl.",
+      "Faster swing = faster ball. Move your hand sideways while swinging to curve it.",
+      "Strike = all 10 pins with the first ball. Crossed arms = pause."
+    ],
+    "ar": [
+      "قف على بعد مترين، والجزء العلوي ظاهر (لاعبان: جنباً إلى جنب، ويلعبان في نفس الوقت).",
+      "تحرّك يميناً أو يساراً لتحريك سهم الاتجاه.",
+      "أنزل ذراعك بجانب وركك، ثم أرجحها للأمام وللأعلى فوق كتفك لترمي.",
+      "أرجحة أسرع = كرة أسرع. حرّك يدك جانبياً أثناء الأرجحة لتنحرف الكرة.",
+      "سترايك = إسقاط القوارير العشر بالرمية الأولى. تقاطع الذراعين = إيقاف مؤقت."
+    ]
+  },
+  "thumbnail": "assets/thumb.svg",
+  "banner": "assets/banner.svg",
+  "accent": "#3B82F6",
+  "category": "sports",
+  "tags": [
+    "party",
+    "family",
+    "multiplayer",
+    "full-body"
+  ],
+  "tracking": "upper-body",
+  "players": {
+    "min": 1,
+    "max": 2
+  },
+  "requirements": {
+    "camera": true,
+    "distanceMeters": 2,
+    "webgl": true,
+    "space": {
+      "en": "2 × 2 m",
+      "ar": "2 × 2 م"
+    }
+  },
+  "durationMinutes": 4,
+  "access": "premium",
+  "visibility": "public",
+  "version": "1.0.0",
+  "entry": "scene.html",
+  "enabled": true,
+  "status": "available",
+  "hud": "minimal",
+  "cameraPreview": "corners"
+}

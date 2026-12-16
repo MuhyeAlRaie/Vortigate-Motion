@@ -1,0 +1,127 @@
+{
+  "_notes": "The store reads this list. To add a game: create games/<id>/ (config.json + scene.html + game.js + assets/), then add an entry here (npm run new-game does both). featured = in the home banner · popularity = order in 'Popular' · addedAt = order in 'Recently added' · enabled:false hides the game everywhere.",
+  "version": 1,
+  "games": [
+    {
+      "id": "hand-challenge",
+      "enabled": true,
+      "featured": true,
+      "popularity": 95,
+      "addedAt": "2026-12-10"
+    },
+    {
+      "id": "motion-adventure",
+      "enabled": true,
+      "featured": true,
+      "popularity": 92,
+      "addedAt": "2026-12-12",
+      "badge": {
+        "en": "New",
+        "ar": "جديد"
+      }
+    },
+    {
+      "id": "body-challenge",
+      "enabled": true,
+      "featured": true,
+      "popularity": 88,
+      "addedAt": "2026-12-11"
+    },
+    {
+      "id": "fruit-slice",
+      "enabled": true,
+      "featured": false,
+      "popularity": 90,
+      "addedAt": "2026-12-14"
+    },
+    {
+      "id": "bowling",
+      "enabled": true,
+      "featured": true,
+      "popularity": 91,
+      "addedAt": "2026-12-16",
+      "badge": {
+        "en": "New",
+        "ar": "جديد"
+      }
+    },
+    {
+      "id": "boxing-fit",
+      "enabled": true,
+      "featured": true,
+      "popularity": 86,
+      "addedAt": "2026-12-15",
+      "badge": {
+        "en": "New",
+        "ar": "جديد"
+      }
+    },
+    {
+      "id": "goalkeeper",
+      "enabled": true,
+      "featured": false,
+      "popularity": 84,
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "rhythm-dance",
+      "enabled": true,
+      "featured": true,
+      "popularity": 82,
+      "addedAt": "2026-12-16",
+      "badge": {
+        "en": "New",
+        "ar": "جديد"
+      }
+    },
+    {
+      "id": "ski-slalom",
+      "enabled": true,
+      "featured": false,
+      "popularity": 80,
+      "addedAt": "2026-12-15"
+    },
+    {
+      "id": "bubble-pop",
+      "enabled": true,
+      "featured": false,
+      "popularity": 78,
+      "addedAt": "2026-12-14"
+    },
+    {
+      "id": "table-tennis",
+      "enabled": true,
+      "featured": false,
+      "popularity": 40,
+      "addedAt": "2026-12-01"
+    },
+    {
+      "id": "jump-rope",
+      "enabled": true,
+      "featured": false,
+      "popularity": 36,
+      "addedAt": "2026-12-01"
+    },
+    {
+      "id": "tennis-smash",
+      "enabled": true,
+      "featured": false,
+      "popularity": 34,
+      "addedAt": "2026-12-01"
+    },
+    {
+      "id": "kart-racer",
+      "enabled": true,
+      "featured": false,
+      "popularity": 32,
+      "addedAt": "2026-12-01"
+    },
+    {
+      "id": "wall-breaker",
+      "enabled": true,
+      "featured": false,
+      "popularity": 30,
+      "addedAt": "2026-12-01"
+    }
+  ]
+}

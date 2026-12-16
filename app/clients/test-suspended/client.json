@@ -1,0 +1,33 @@
+{
+  "id": "test-suspended",
+  "plan": "home",
+  "active": false,
+  "displayName": {
+    "en": "Test (suspended)",
+    "ar": "Test (suspended)"
+  },
+  "subscription": {
+    "start": "2026-12-01",
+    "end": "2027-05-31"
+  },
+  "auth": {
+    "username": "test",
+    "passwordSha256": "35c6c974a77672bc6d15214f784d9440a3e3a5fd64fdc09469f7b54b0e4e0fef"
+  },
+  "games": {
+    "enabled": [],
+    "disabled": []
+  },
+  "categories": [],
+  "maxStations": 1,
+  "features": {},
+  "branding": {
+    "name": {
+      "en": "Test (suspended)",
+      "ar": "Test (suspended)"
+    }
+  },
+  "home": {},
+  "contactUrl": "https://motion.vortigate.com/#/page/contact",
+  "_notes": "TEST CLIENT for the acceptance tests (suspended). Delete before production if not needed."
+}

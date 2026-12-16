@@ -1,0 +1,57 @@
+{
+  "id": "bubble-pop",
+  "title": {
+    "en": "Bubble Letters",
+    "ar": "فقاعات الحروف"
+  },
+  "shortDescription": {
+    "en": "Pop the bubbles with the right letter or number. Learning with your hands!",
+    "ar": "افقع الفقاعات التي تحمل الحرف أو الرقم الصحيح. تعلّم بيديك!"
+  },
+  "description": {
+    "en": "A playful learning game for kids. The target letter or number appears at the top — find it among the floating bubbles and pop it with your finger. Arabic letters in Arabic, English letters in English, numbers in both.",
+    "ar": "لعبة تعليمية ممتعة للأطفال. يظهر الحرف أو الرقم المطلوب في الأعلى، فابحث عنه بين الفقاعات الطائرة وافقعه بإصبعك. الحروف العربية بالعربية، والإنجليزية بالإنجليزية، والأرقام في الحالتين."
+  },
+  "howToPlay": {
+    "en": [
+      "Look at the target at the top of the screen.",
+      "Touch the matching bubble with your finger to pop it.",
+      "Wrong bubbles cost a few points.",
+      "After 3 correct pops the target changes."
+    ],
+    "ar": [
+      "انظر إلى المطلوب أعلى الشاشة.",
+      "المس الفقاعة المطابقة بإصبعك لتفقعها.",
+      "الفقاعة الخاطئة تخصم بعض النقاط.",
+      "بعد 3 إجابات صحيحة يتغير المطلوب."
+    ]
+  },
+  "thumbnail": "assets/thumb.svg",
+  "banner": "assets/banner.svg",
+  "accent": "#06B6D4",
+  "category": "educational",
+  "tags": [
+    "hand-tracking",
+    "family"
+  ],
+  "tracking": "hand",
+  "players": {
+    "min": 1,
+    "max": 1
+  },
+  "requirements": {
+    "camera": true,
+    "distanceMeters": 1,
+    "space": {
+      "en": "Arm's reach",
+      "ar": "مدى الذراعين"
+    }
+  },
+  "durationMinutes": 1,
+  "access": "free",
+  "visibility": "public",
+  "version": "1.0.0",
+  "entry": "scene.html",
+  "enabled": true,
+  "status": "available"
+}

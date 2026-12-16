@@ -1,0 +1,28 @@
+{
+  "id": "demo",
+  "plan": "demo",
+  "displayName": {
+    "en": "Public demo",
+    "ar": "العرض التجريبي"
+  },
+  "demo": {
+    "games": [
+      "hand-challenge",
+      "fruit-slice",
+      "motion-adventure",
+      "body-challenge",
+      "boxing-fit",
+      "ski-slalom",
+      "bowling"
+    ],
+    "sessionMinutes": 3,
+    "maxSessionsPerDay": 10,
+    "replay": true,
+    "saveResults": false,
+    "features": {
+      "fullBodyTracking": true
+    },
+    "ctaUrl": "https://motion.vortigate.com/#/page/contact"
+  },
+  "_notes": "Public demo: https://motion.vortigate.com/?client=demo — no login. demo.games = playable games (others are shown locked) · sessionMinutes = time per game session · maxSessionsPerDay = per device (browser) · replay = 'Play again' button · saveResults = keep scores in My Library. Edit here or in the admin dashboard."
+}

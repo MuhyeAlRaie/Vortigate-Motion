@@ -1,0 +1,33 @@
+{
+  "id": "test-expired",
+  "plan": "home",
+  "active": true,
+  "displayName": {
+    "en": "Test (expired)",
+    "ar": "Test (expired)"
+  },
+  "subscription": {
+    "start": "2025-11-01",
+    "end": "2026-11-30"
+  },
+  "auth": {
+    "username": "test",
+    "passwordSha256": "3a68b998a1acee9bcf051bafd0de50c0105231cf3950f1d7ca323c2b3d61edfc"
+  },
+  "games": {
+    "enabled": [],
+    "disabled": []
+  },
+  "categories": [],
+  "maxStations": 1,
+  "features": {},
+  "branding": {
+    "name": {
+      "en": "Test (expired)",
+      "ar": "Test (expired)"
+    }
+  },
+  "home": {},
+  "contactUrl": "https://motion.vortigate.com/#/page/contact",
+  "_notes": "TEST CLIENT for the acceptance tests (expired 2026-11-30). Delete before production if not needed."
+}

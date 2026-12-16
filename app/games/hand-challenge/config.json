@@ -1,0 +1,25 @@
+{
+  "id": "hand-challenge",
+  "title": { "en": "Star Catcher", "ar": "صائد النجوم" },
+  "shortDescription": { "en": "Catch falling stars with your hands, pinch the golden ones and dodge the meteors.", "ar": "التقط النجوم المتساقطة بيديك، واضغط Pinch على الذهبية، وتجنّب النيازك." },
+  "description": { "en": "A fast hand-tracking challenge under a glowing night sky. Move your hands to catch blue stars, pinch the rare golden stars for big bonuses and keep away from the burning meteors. Build combos for a multiplier — you have 60 seconds.", "ar": "تحدٍّ سريع بتتبع اليد تحت سماء ليلية مضيئة. حرّك يديك لالتقاط النجوم الزرقاء، واضغط Pinch على النجوم الذهبية النادرة لنقاط كبيرة، وابتعد عن النيازك المشتعلة. اجمع سلسلة التقاطات لمضاعفة النقاط، ولديك 60 ثانية." },
+  "howToPlay": {
+    "en": ["Stand about 1 m from the camera and raise both hands.", "Touch blue stars with your fingertips to catch them.", "Golden stars: touch AND pinch (thumb + index) for +50.", "Avoid red meteors — they break your combo and cost 30 points."],
+    "ar": ["قف على بعد متر من الكاميرا وارفع يديك.", "المس النجوم الزرقاء بأطراف أصابعك لالتقاطها.", "النجوم الذهبية: المسها واضغط Pinch (الإبهام + السبابة) لتحصل على 50+.", "تجنّب النيازك الحمراء، فهي تكسر السلسلة وتخصم 30 نقطة."]
+  },
+  "thumbnail": "assets/thumb.svg",
+  "banner": "assets/banner.svg",
+  "accent": "#3B82F6",
+  "category": "party",
+  "tags": ["hand-tracking", "arcade", "family"],
+  "tracking": "hand",
+  "players": { "min": 1, "max": 2 },
+  "requirements": { "camera": true, "distanceMeters": 1, "webgl": false, "space": { "en": "Arm's reach", "ar": "مدى الذراعين" } },
+  "durationMinutes": 1,
+  "access": "free",
+  "visibility": "public",
+  "version": "1.0.0",
+  "entry": "scene.html",
+  "enabled": true,
+  "status": "available"
+}
